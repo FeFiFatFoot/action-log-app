@@ -1,0 +1,10 @@
+^D:\WORK\FILOAPP\ACTION_LOG_APP\BUILD\WINDOWS\X64\CMAKEFILES\E43354FBDC09476371655B819A0DAB59\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SD:/Work/filoapp/action_log_app/windows -BD:/Work/filoapp/action_log_app/build/windows/x64 --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/Work/filoapp/action_log_app/build/windows/x64/action_log_app.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

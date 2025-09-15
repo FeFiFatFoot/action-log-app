@@ -1,0 +1,11 @@
+D:/Work/filoapp/action_log_app/build/windows/x64/runner/Debug/data/icudtl.dat
+D:/Work/filoapp/action_log_app/build/windows/x64/runner/Debug/flutter_windows.dll
+D:/Work/filoapp/action_log_app/build/windows/x64/runner/Debug/data/flutter_assets/AssetManifest.bin
+D:/Work/filoapp/action_log_app/build/windows/x64/runner/Debug/data/flutter_assets/AssetManifest.json
+D:/Work/filoapp/action_log_app/build/windows/x64/runner/Debug/data/flutter_assets/FontManifest.json
+D:/Work/filoapp/action_log_app/build/windows/x64/runner/Debug/data/flutter_assets/fonts/MaterialIcons-Regular.otf
+D:/Work/filoapp/action_log_app/build/windows/x64/runner/Debug/data/flutter_assets/kernel_blob.bin
+D:/Work/filoapp/action_log_app/build/windows/x64/runner/Debug/data/flutter_assets/NativeAssetsManifest.json
+D:/Work/filoapp/action_log_app/build/windows/x64/runner/Debug/data/flutter_assets/NOTICES.Z
+D:/Work/filoapp/action_log_app/build/windows/x64/runner/Debug/data/flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf
+D:/Work/filoapp/action_log_app/build/windows/x64/runner/Debug/data/flutter_assets/shaders/ink_sparkle.frag
